@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octodns-nimisto"
+version = "1.0.0"
+description = "Nimisto DNS provider for OctoDNS"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Alexey Morozov" }]
+requires-python = ">=3.9"
+dependencies = [
+    "octodns>=1.5.0",
+    "requests>=2.25.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://nimisto.org"
+Repository = "https://github.com/nimisto/octodns-nimisto"
